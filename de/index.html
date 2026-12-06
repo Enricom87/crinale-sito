@@ -1,0 +1,756 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Crinale · Schneevorhersage für den toskanisch-emilianischen Apennin, Höhe für Höhe</title>
+<meta name="description" content="Schneevorhersage für jede Höhe in Abetone, Cimone, Doganaccia, Corno alle Scale, Garfagnana, Cerreto Laghi, Febbio und am toskanisch-emilianischen Kamm – jeden Morgen aktualisiert aus hochauflösenden Wettermodellen.">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Crinale">
+<meta property="og:title" content="Crinale · Schneevorhersage für den toskanisch-emilianischen Apennin, Höhe für Höhe">
+<meta property="og:description" content="Schneevorhersage für jede Höhe in Abetone, Cimone, Doganaccia, Corno alle Scale, Garfagnana, Cerreto Laghi, Febbio und am toskanisch-emilianischen Kamm – jeden Morgen aktualisiert aus hochauflösenden Wettermodellen.">
+<meta property="og:url" content="https://crinaleappennino.it/de/">
+<meta property="og:locale" content="de">
+<meta property="og:image" content="https://crinaleappennino.it/static/photos/gomito-selletta.jpg">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="preload" href="../static/fonts/pjs-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../static/fonts/pjs-800.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../static/style.css?v=b6f59caa">
+<link rel="alternate" type="application/rss+xml" title="Crinale" href="../feed.xml">
+<link rel="icon" href="../static/brand/mark.svg" type="image/svg+xml">
+<link rel="alternate" hreflang="it" href="https://crinaleappennino.it/">
+<link rel="alternate" hreflang="en" href="https://crinaleappennino.it/en/">
+<link rel="alternate" hreflang="de" href="https://crinaleappennino.it/de/">
+<link rel="alternate" hreflang="fr" href="https://crinaleappennino.it/fr/">
+<link rel="alternate" hreflang="es" href="https://crinaleappennino.it/es/">
+<link rel="alternate" hreflang="zh-Hans" href="https://crinaleappennino.it/zh/">
+<link rel="alternate" hreflang="x-default" href="https://crinaleappennino.it/">
+<link rel="canonical" href="https://crinaleappennino.it/de/">
+<link rel="manifest" href="../manifest.webmanifest">
+<meta name="theme-color" content="#0f2236">
+<link rel="apple-touch-icon" href="../static/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Crinale">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
+  <defs>
+    <g id="g-cloud"><circle cx="24" cy="34" r="11"/><circle cx="36" cy="28" r="13"/><circle cx="46" cy="36" r="9"/><rect x="18" y="34" width="34" height="11" rx="5.5"/></g>
+    <g id="g-flake" stroke-width="2.2" stroke-linecap="round"><path d="M0 -5V5M-4.3 -2.5L4.3 2.5M-4.3 2.5L4.3 -2.5"/></g>
+  </defs>
+  <symbol id="ic-sun" viewBox="0 0 64 64"><g stroke="#f5a623" stroke-width="4" stroke-linecap="round"><path d="M32 6v7M32 51v7M6 32h7M51 32h7M13.6 13.6l5 5M45.4 45.4l5 5M13.6 50.4l5-5M45.4 18.6l5-5"/></g><circle cx="32" cy="32" r="12" fill="#ffc83d"/></symbol>
+  <symbol id="ic-sun-cold" viewBox="0 0 64 64"><g stroke="#7cc4f2" stroke-width="4" stroke-linecap="round"><path d="M32 6v7M32 51v7M6 32h7M51 32h7M13.6 13.6l5 5M45.4 45.4l5 5M13.6 50.4l5-5M45.4 18.6l5-5"/></g><circle cx="32" cy="32" r="12" fill="#ffd45e"/></symbol>
+  <symbol id="ic-partly" viewBox="0 0 64 64"><g stroke="#f5a623" stroke-width="3.5" stroke-linecap="round"><path d="M24 6v6M8 22h6M12.7 10.7l4 4M35.3 10.7l-4 4"/></g><circle cx="24" cy="24" r="10" fill="#ffc83d"/><use href="#g-cloud" fill="#dfe8f0" stroke="#b9c8d6" stroke-width="1" transform="translate(2 6)"/></symbol>
+  <symbol id="ic-cloud" viewBox="0 0 64 64"><use href="#g-cloud" fill="#c9d6e2" transform="translate(-3 -2)"/></symbol>
+  <symbol id="ic-showers" viewBox="0 0 64 64"><g stroke="#f5a623" stroke-width="3" stroke-linecap="round"><path d="M22 4v5M8 18h5M12 8l3.5 3.5"/></g><circle cx="22" cy="19" r="8" fill="#ffc83d"/><use href="#g-cloud" fill="#c9d6e2" transform="translate(0 -4)"/><g stroke="#3d8fd6" stroke-width="3" stroke-linecap="round"><path d="M28 48l-3 7M40 48l-3 7"/></g></symbol>
+  <symbol id="ic-rain" viewBox="0 0 64 64"><use href="#g-cloud" fill="#9fb0c1" transform="translate(-3 -8)"/><g stroke="#2f7fd0" stroke-width="3" stroke-linecap="round"><path d="M22 44l-3 8M32 44l-3 8M42 44l-3 8M27 54l-2 5M37 54l-2 5"/></g></symbol>
+  <symbol id="ic-storm" viewBox="0 0 64 64"><use href="#g-cloud" fill="#7d8ea0" transform="translate(-3 -8)"/><path d="M34 38l-9 13h7l-4 11 12-15h-7l5-9z" fill="#ffcc2e" stroke="#e0a800" stroke-width="1"/><g stroke="#2f7fd0" stroke-width="3" stroke-linecap="round"><path d="M20 44l-2 6M46 44l-2 6"/></g></symbol>
+  <symbol id="ic-snow" viewBox="0 0 64 64"><use href="#g-cloud" fill="#d3dfea" transform="translate(-3 -8)"/><g stroke="#4aa3e0"><use href="#g-flake" transform="translate(24 50)"/><use href="#g-flake" transform="translate(40 50)"/></g></symbol>
+  <symbol id="ic-snow-heavy" viewBox="0 0 64 64"><use href="#g-cloud" fill="#b9cad9" transform="translate(-3 -10)"/><g stroke="#2f8fd8"><use href="#g-flake" transform="translate(18 46)"/><use href="#g-flake" transform="translate(32 46)"/><use href="#g-flake" transform="translate(46 46)"/><use href="#g-flake" transform="translate(25 57)"/><use href="#g-flake" transform="translate(39 57)"/></g></symbol>
+  <symbol id="ic-wind" viewBox="0 0 64 64"><g fill="none" stroke="#6f8aa3" stroke-width="4" stroke-linecap="round"><path d="M8 24h30a7 7 0 1 0-7-7"/><path d="M8 34h42a7 7 0 1 1-7 7"/><path d="M8 44h20"/></g></symbol>
+  <symbol id="ic-moon" viewBox="0 0 64 64"><path d="M40 12a20 20 0 1 0 14 30 17 17 0 0 1-14-30z" fill="#ffe08a" stroke="#e8c45a" stroke-width="1.5"/></symbol>
+  <symbol id="ic-moon-cloud" viewBox="0 0 64 64"><path d="M30 6a14 14 0 1 0 12 21 12 12 0 0 1-12-21z" fill="#ffe08a" stroke="#e8c45a" stroke-width="1.2"/><use href="#g-cloud" fill="#dfe8f0" stroke="#b9c8d6" stroke-width="1" transform="translate(2 6)"/></symbol>
+</svg>
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="../de/"><img src="../static/brand/mark.svg" alt="" width="36" height="36"><span class="brand-txt"><b>Crinale</b><small>APPENNINO</small></span></a>
+    <nav>
+      <a href="../de/#localita">Skigebiete</a>
+      <a href="../de/tendenze/">Trends</a>
+      <a href="../de/radar/">Radar</a>
+      <a href="../de/percorsi/">Touren</a>
+      <a href="../de/newsletter/">Schneealarm</a>
+      <a href="../de/metodo/">So arbeiten wir</a>
+      <a href="../de/app/">App</a>
+      <a href="../de/sponsor/" class="cta">Sponsor werden</a>
+      <a class="tg-ico" href="https://t.me/crinaleappennino" rel="noopener" aria-label="Telegram-Kanal" title="Telegram-Kanal"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M21.9 4.3 18.7 19.4c-.2 1-.9 1.3-1.7.8l-4.8-3.5-2.3 2.2c-.3.3-.5.5-1 .5l.3-4.9 8.9-8c.4-.3-.1-.5-.6-.2L6.5 13.2 1.8 11.7c-1-.3-1-1 .2-1.5L20.5 3c.9-.3 1.6.2 1.4 1.3z"/></svg><span>Telegram</span></a>
+      <details class="langs"><summary aria-label="Sprache">🌐 DE</summary><div><a href="../" hreflang="it" lang="it">Italiano</a><a href="../en/" hreflang="en" lang="en">English</a><a href="../de/" hreflang="de" lang="de" aria-current="true">Deutsch</a><a href="../fr/" hreflang="fr" lang="fr">Français</a><a href="../es/" hreflang="es" lang="es">Español</a><a href="../zh/" hreflang="zh-Hans" lang="zh-Hans">中文</a></div></details>
+    </nav>
+  </div>
+</header>
+<div class="appbar" id="appbar" hidden>
+  <div class="wrap appbar-in">
+    <img src="../static/brand/mark.svg" alt="" width="36" height="36">
+    <a class="appbar-txt" href="../de/app/">
+      <strong>📲 Hol dir die Crinale-App</strong>
+      <small class="ab-short ab-ios">Tippe auf <b>Teilen</b> ⬆️ und dann <b>Zum Home-Bildschirm</b></small>
+      <small class="ab-short ab-android">Chrome-Menü ⋮ → <b>App installieren</b></small>
+      <small class="ab-short ab-inapp">Öffne die Seite in Safari oder Chrome, um sie zu installieren</small>
+    </a>
+    <button class="btn small" id="install-btn" hidden>Installieren</button>
+    <button class="ab-close" id="appbar-close" aria-label="Schließen">×</button>
+  </div>
+</div>
+
+<main>
+
+<section class="hero has-photo" style="background-image:linear-gradient(180deg,rgba(9,22,36,.35),rgba(9,22,36,.72)),url('../static/photos/gomito-selletta.jpg');background-position:center 40%">
+  <div class="wrap">
+    <p class="kicker">Toskanisch-emilianischer Apennin · 11 Gebiete · 24 Touren</p>
+    <h1>Hoch oder nicht? Wir sagen es dir in einer Minute.</h1>
+    <p class="lead">Freitagabend, immer dasselbe: zehn Wetterseiten, drei Webcams und eine Gruppenchat, in der jeder etwas anderes sagt. Crinale bündelt die besten Wettermodelle, offene Lifte und die schönsten Touren, von Abetone bis Cusna. Auf einer Seite, jeden Morgen, kostenlos.</p>
+    <p class="hero-cta"><a class="btn" href="#viaggio">So funktioniert&#39;s ↓</a>
+    <a class="btn tg" href="https://t.me/crinaleappennino" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M21.9 4.3 18.7 19.4c-.2 1-.9 1.3-1.7.8l-4.8-3.5-2.3 2.2c-.3.3-.5.5-1 .5l.3-4.9 8.9-8c.4-.3-.1-.5-.6-.2L6.5 13.2 1.8 11.7c-1-.3-1-1 .2-1.5L20.5 3c.9-.3 1.6.2 1.4 1.3z"/></svg> Auf Telegram folgen</a></p>
+    <div class="today-box"><b>Heute am Kamm</b> <span>❄️ Ab Freitag, 11. Dezember kommt Schnee auf den Kamm, danach zieht die Kälte ein. Wähle dein Gebiet und schau, wie viel kommt – Höhe für Höhe.</span> <small>aktualisiert 06/12/2026 16:56</small><span class="runs-line">📡 Daten: Europäisch 07 Uhr · Szenarien 07 Uhr · Amerikanisch 07 Uhr · ICON-2I 13 Uhr · AROME 10 Uhr · <b>nächstes europäisches Modell gegen 20:58</b></span></div>
+  </div>
+  <span class="photo-credit">Foto: Innocenti.rob · <a href="https://commons.wikimedia.org/wiki/File:Monte_Gomito_e_rifugio_della_Selletta.JPG" rel="noopener">CC BY 3.0</a></span>
+</section>
+
+
+<section class="wrap why-box">
+  <p class="kicker-dark">🎯 Warum Crinale anders ist</p>
+  <h2>Vorhersagen für den Kamm, nicht für ganz Italien</h2>
+  <p>Nationale Wetterseiten nutzen dieselbe Formel von Bozen bis Palermo und Modelle, die den Apennin als abgerundeten Hügel sehen. So liegen sie genau dort daneben, wo es hier am meisten zählt: ab welcher Höhe es schneit und wie viel Schnee liegen bleibt.</p>
+  <ul class="why">
+    <li><span>🧭</span><div><b>Der Wind wählt das Modell</b> Kein blinder Durchschnitt: Bei Libeccio führen die 2-km-Modelle (ICON-2I und AROME), die sehen, wie die Wolken auf die toskanische Seite prallen; bei Grecale zählen die besten Modelle für die emilianische Seite mehr.</div></li>
+    <li><span>🌡️</span><div><b>Die echte Schneefallgrenze</b> Nicht die theoretische Nullgradgrenze: Wir nutzen die Feuchttemperatur, senken die Grenze bei starkem Schneefall und berücksichtigen die Kaltluft, die sich in Mulden wie Val di Luce und Lago Santo staut.</div></li>
+    <li><span>📏</span><div><b>Schnee Höhe für Höhe</b> An der Basis, auf halber Höhe und am Gipfel. Schwer und nass bei Libeccio, pulvrig bei Kälte, und weniger dort, wo der Wind die Grate fegt, vom Gomito über die Croce Arcana bis zum Cimone.</div></li>
+    <li><span>🔭</span><div><b>Zwei Motoren, zwei Zeithorizonte</b> Lokale Physik für die ersten 5 Tage; vom 6. bis 30. Tag rund 300 Szenarien und die Indizes der großen Kälte (NAO, AO, Polarwirbel).</div></li>
+  </ul>
+  <p class="why-foot">Du musst uns nicht aufs Wort glauben: Jeden Tag vergleichen wir die Vorhersagen mit dem von den Stationen gemessenen Schnee, und die Ergebnisse sind öffentlich. <a href="../de/pagella/">📊 Zeugnis</a> · <a href="../de/metodo/">Methode und Quellen</a></p>
+</section>
+
+
+
+
+<section class="wrap journey" id="viaggio">
+  <p class="kicker-dark">So funktioniert&#39;s</p>
+  <h2>Dein Apennin-Wochenende in vier Schritten</h2>
+  <ol class="steps">
+    <li><span class="st-n">1</span><span class="st-ic">🛋️</span>
+      <h3>Freitagabend, vom Sofa aus</h3>
+      <p>Scroll durch die Gebiete und sieh, wo es schneit, wo die Sonne scheint und wer in den nächsten Tagen am meisten davon hat.</p>
+      <a href="#localita">Gebiete ansehen →</a></li>
+    <li><span class="st-n">2</span><span class="st-ic">☕</span>
+      <h3>Samstag, im Morgengrauen</h3>
+      <p>Wetter Stunde für Stunde, Wind am Grat und offene Lifte: Entscheide, wann du losfährst und wann du zurückkommst.</p>
+      <a href="../de/abetone/#ore">Stündliche Vorhersage öffnen →</a></li>
+    <li><span class="st-n">3</span><span class="st-ic">🥾</span>
+      <h3>Oben, auch ohne Empfang</h3>
+      <p>24 Touren mit GPX-Track und den vorhergesagten Bedingungen auf der richtigen Höhe. Speichere sie vor dem Start auf dem Handy.</p>
+      <a href="../de/percorsi/">Tour auswählen →</a></li>
+    <li><span class="st-n">4</span><span class="st-ic">🔔</span>
+      <h3>Den Rest der Woche</h3>
+      <p>Du musst nicht daran denken nachzusehen: Wenn Schnee kommt, sagen wir dir Bescheid, auf Telegram oder per E-Mail.</p>
+      <a href="https://t.me/crinaleappennino" rel="noopener">Alarme aktivieren →</a></li>
+  </ol>
+</section>
+
+
+<section class="wrap" id="dovevado">
+  <h2>Wohin am Wochenende?</h2>
+  <p class="muted">Alle Orte im Vergleich: Wetter, Neuschnee und offene Lifte.</p>
+  <div class="bp-grid">
+    
+    <article class="bp-card">
+      <span class="bp-day">Sonntag, 6. Dezember</span>
+      <h3>Fast überall gutes Wetter: nimm den bequemsten Ort.</h3>
+      <ol class="bp-list">
+        
+        <li class="wk-green"><a href="../de/abetone/#weekend"><i class="wk-dot"></i><b>Abetone</b><span>Sonne · 0/9 Lifte</span></a></li>
+        
+        <li class="wk-green"><a href="../de/cimone/#weekend"><i class="wk-dot"></i><b>Cimone</b><span>Sonne</span></a></li>
+        
+        <li class="wk-green"><a href="../de/le-polle/#weekend"><i class="wk-dot"></i><b>Le Polle</b><span>Sonne</span></a></li>
+        
+        <li class="wk-green"><a href="../de/cimoncino/#weekend"><i class="wk-dot"></i><b>Cimoncino</b><span>Sonne</span></a></li>
+        
+      </ol>
+      <div class="bp-foot"><span class="wk-sure s-sure">🔒 Zuverlässig</span>
+      </div>
+    </article>
+    
+  </div>
+</section>
+
+
+
+
+<section class="wrap" id="localita">
+  <h2>Wähle dein Ziel</h2>
+  <p class="muted">Jeder Ort hat seinen eigenen Schnee: Pisten, Mulden und Gipfel, Höhe für Höhe. Zahlen aus unserer Berechnung für die nächsten 5 Tage.</p>
+  
+  <div class="sg">
+    <a class="sg-head" href="../de/abetone/" style="background-image:linear-gradient(90deg,rgba(9,22,36,.82),rgba(9,22,36,.25)),url('../static/photos/abetone-enrico-640.jpg');background-position:center 44%">
+      <h3>Abetone</h3><small>Toskana · PT</small><span class="sg-more">Lifte, Webcams und Straße →</span></a>
+    <div class="sg-grid">
+    
+      <a class="spot sp-vetta" href="../de/punti/monte-gomito/">
+        <span class="sp-name"><b>Monte Gomito</b> <small>1892 m · Gipfel</small></span>
+        <span class="sp-num"><b>0 cm</b> <small>bis Do</small></span>
+        
+        
+        <span class="sp-lead">Kein Schnee in den nächsten 5 Tagen.</span>
+        <span class="mini-icons strip5"><span title="Strahlender Sonnenschein">Heute<svg viewBox="0 0 64 64"><use href="#ic-sun"/></svg><strong>–</strong><em>&nbsp;</em></span><span title="Sonne und frische Luft">Morgen<svg viewBox="0 0 64 64"><use href="#ic-sun-cold"/></svg><strong>–</strong><em>&nbsp;</em></span><span title="Sonne und Wolken">Di<svg viewBox="0 0 64 64"><use href="#ic-partly"/></svg><strong>–</strong><em>&nbsp;</em></span><span title="Bedeckt">Mi<svg viewBox="0 0 64 64"><use href="#ic-cloud"/></svg><strong>–</strong><em>&nbsp;</em></span><span title="Strahlender Sonnenschein">Do<svg viewBox="0 0 64 64"><use href="#ic-sun"/></svg><strong>–</strong><em>&nbsp;</em></span></span>
+        
+      </a>
+    
+      <a class="spot sp-piste" href="../de/punti/val-di-luce/">
+        <span class="sp-name"><b>Val di Luce</b> <small>1500 m · Pisten</small></span>
+        <span class="sp-num"><b>0 cm</b> <small>bis Do</small></span>
+        
+        
+        <span class="sp-lead">Kein Schnee in den nächsten 5 Tagen.</span>
+        <span class="mini-icons strip5"><span title="Strahlender Sonnenschein">Heute<svg viewBox="0 0 64 64"><use href="#ic-sun"/></svg><strong>–</strong><em>&nbsp;</em></span><span title="Strahlender Sonnenschein">Morgen<svg viewBox="0 0 64 64"><use href="#ic-sun"/></svg><strong>–</strong><em>&nbsp;</em></span><span title="Sonne und Wolken">Di<svg viewBox="0 0 64 64"><use href="#ic-partly"/></svg><strong>–</strong><em>&nbsp;</em></span><span title="Bedeckt">Mi<svg viewBox="0 0 64 64"><use href="#ic-cloud"/></svg><strong>–</strong><em>&nbsp;</em></span><span title="Strahlender Sonnenschein">Do<svg viewBox="0 0 64 64"><use href="#ic-sun"/></svg><strong>–</strong><em>&nbsp;</em></span></span>
+        
+      </a>
+    
+      <a class="spot sp-piste" href="../de/punti/abetone-passo/">
+        <span class="sp-name"><b>Passo dell&#39;Abetone</b> <small>1388 m · Pisten</small></span>
+        <span class="sp-num"><b>0 cm</b> <small>bis Do</small></span>
+        
+        
+        <span class="sp-lead">Kein Schnee in den nächsten 5 Tagen.</span>
+        <span class="mini-icons strip5"><span title="Strahlender Sonnenschein">Heute<svg viewBox="0 0 64 64"><use href="#ic-sun"/></svg><strong>–</strong><em>&nbsp;</em></span><span title="Strahlender Sonnenschein">Morgen<svg viewBox="0 0 64 64"><use href="#ic-sun"/></svg><strong>–</strong><em>&nbsp;</em></span><span title="Sonne und Wolken">Di<svg viewBox="0 0 64 64"><use href="#ic-partly"/></svg><strong>–</strong><em>&nbsp;</em></span><span title="Bedeckt">Mi<svg viewBox="0 0 64 64"><use href="#ic-cloud"/></svg><strong>–</strong><em>&nbsp;</em></span><span title="Strahlender Sonnenschein">Do<svg viewBox="0 0 64 64"><use href="#ic-sun"/></svg><strong>–</strong><em>&nbsp;</em></span></span>
+        
+      </a>
+    
+    </div>
+  </div>
+  
+  <div class="sg">
+    <a class="sg-head" href="../de/cimone/" style="background-image:linear-gradient(90deg,rgba(9,22,36,.82),rgba(9,22,36,.25)),url('../static/photos/cimone-lupo-640.jpg');background-position:center 45%">
+      <h3>Cimone</h3><small>Emilia-Romagna · MO</small><span class="sg-more">Lifte, Webcams und Straße →</span></a>
+    <div class="sg-grid">
+    
+      <a class="spot sp-vetta" href="../de/punti/monte-cimone/">
+        <span class="sp-name"><b>Monte Cimone</b> <small>2165 m · Gipfel</small></span>
+        <span class="sp-num"><b>0 cm</b> <small>bis Do</small></span>
+        
+        
+        <span class="sp-lead">Kein Schnee in den nächsten 5 Tagen.</span>
+        <span class="mini-icons strip5"><span title="Sonne und frische Luft">Heute<svg viewBox="0 0 64 64"><use href="#ic-sun-cold"/></svg><strong>–</strong><em>&nbsp;</em></span><span title="Sonne und frische Luft">Morgen<svg viewBox="0 0 64 64"><use href="#ic-sun-cold"/></svg><strong>–</strong><em>&nbsp;</em></span><span title="Sonne und Wolken">Di<svg viewBox="0 0 64 64"><use href="#ic-partly"/></svg><strong>–</strong><em>&nbsp;</em></span><span title="Starker Wind am Grat">Mi<svg viewBox="0 0 64 64"><use href="#ic-wind"/></svg><strong>–</strong><em>&nbsp;</em></span><span title="Starker Wind am Grat">Do<svg viewBox="0 0 64 64"><use href="#ic-wind"/></svg><strong>–</strong><em>&nbsp;</em></span></span>
+        
+      </a>
+    
+      <a class="spot sp-piste" href="../de/punti/passo-del-lupo/">
+        <span class="sp-name"><b>Passo del Lupo</b> <small>1550 m · Pisten</small></span>
+        <span class="sp-num"><b>0 cm</b> <small>bis Do</small></span>
+        
+        
+        <span class="sp-lead">Kein Schnee in den nächsten 5 Tagen.</span>
+        <span class="mini-icons strip5"><span title="Strahlender Sonnenschein">Heute<svg viewBox="0 0 64 64"><use href="#ic-sun"/></svg><strong>–</strong><em>&nbsp;</em></span><span title="Strahlender Sonnenschein">Morgen<svg viewBox="0 0 64 64"><use href="#ic-sun"/></svg><strong>–</strong><em>&nbsp;</em></span><span title="Sonne und Wolken">Di<svg viewBox="0 0 64 64"><use href="#ic-partly"/></svg><strong>–</strong><em>&nbsp;</em></span><span title="Bedeckt">Mi<svg viewBox="0 0 64 64"><use href="#ic-cloud"/></svg><strong>–</strong><em>&nbsp;</em></span><span title="Strahlender Sonnenschein">Do<svg viewBox="0 0 64 64"><use href="#ic-sun"/></svg><strong>–</strong><em>&nbsp;</em></span></span>
+        
+      </a>
+    
+      <a class="spot sp-piste" href="../de/punti/lago-ninfa/">
+        <span class="sp-name"><b>Lago della Ninfa</b> <small>1500 m · Pisten</small></span>
+        <span class="sp-num"><b>0 cm</b> <small>bis Do</small></span>
+        
+        
+        <span class="sp-lead">Kein Schnee in den nächsten 5 Tagen.</span>
+        <span class="mini-icons strip5"><span title="Strahlender Sonnenschein">Heute<svg viewBox="0 0 64 64"><use href="#ic-sun"/></svg><strong>–</strong><em>&nbsp;</em></span><span title="Strahlender Sonnenschein">Morgen<svg viewBox="0 0 64 64"><use href="#ic-sun"/></svg><strong>–</strong><em>&nbsp;</em></span><span title="Sonne und Wolken">Di<svg viewBox="0 0 64 64"><use href="#ic-partly"/></svg><strong>–</strong><em>&nbsp;</em></span><span title="Bedeckt">Mi<svg viewBox="0 0 64 64"><use href="#ic-cloud"/></svg><strong>–</strong><em>&nbsp;</em></span><span title="Strahlender Sonnenschein">Do<svg viewBox="0 0 64 64"><use href="#ic-sun"/></svg><strong>–</strong><em>&nbsp;</em></span></span>
+        
+      </a>
+    
+      <a class="spot sp-piste" href="../de/punti/cimoncino/">
+        <span class="sp-name"><b>Cimoncino</b> <small>1400 m · Pisten</small></span>
+        <span class="sp-num"><b>0 cm</b> <small>bis Do</small></span>
+        
+        
+        <span class="sp-lead">Kein Schnee in den nächsten 5 Tagen.</span>
+        <span class="mini-icons strip5"><span title="Strahlender Sonnenschein">Heute<svg viewBox="0 0 64 64"><use href="#ic-sun"/></svg><strong>–</strong><em>&nbsp;</em></span><span title="Strahlender Sonnenschein">Morgen<svg viewBox="0 0 64 64"><use href="#ic-sun"/></svg><strong>–</strong><em>&nbsp;</em></span><span title="Sonne und Wolken">Di<svg viewBox="0 0 64 64"><use href="#ic-partly"/></svg><strong>–</strong><em>&nbsp;</em></span><span title="Bedeckt">Mi<svg viewBox="0 0 64 64"><use href="#ic-cloud"/></svg><strong>–</strong><em>&nbsp;</em></span><span title="Strahlender Sonnenschein">Do<svg viewBox="0 0 64 64"><use href="#ic-sun"/></svg><strong>–</strong><em>&nbsp;</em></span></span>
+        
+      </a>
+    
+      <a class="spot sp-piste" href="../de/punti/le-polle/">
+        <span class="sp-name"><b>Le Polle</b> <small>1300 m · Pisten</small></span>
+        <span class="sp-num"><b>0 cm</b> <small>bis Do</small></span>
+        
+        
+        <span class="sp-lead">Kein Schnee in den nächsten 5 Tagen.</span>
+        <span class="mini-icons strip5"><span title="Strahlender Sonnenschein">Heute<svg viewBox="0 0 64 64"><use href="#ic-sun"/></svg><strong>–</strong><em>&nbsp;</em></span><span title="Strahlender Sonnenschein">Morgen<svg viewBox="0 0 64 64"><use href="#ic-sun"/></svg><strong>–</strong><em>&nbsp;</em></span><span title="Sonne und Wolken">Di<svg viewBox="0 0 64 64"><use href="#ic-partly"/></svg><strong>–</strong><em>&nbsp;</em></span><span title="Bedeckt">Mi<svg viewBox="0 0 64 64"><use href="#ic-cloud"/></svg><strong>–</strong><em>&nbsp;</em></span><span title="Strahlender Sonnenschein">Do<svg viewBox="0 0 64 64"><use href="#ic-sun"/></svg><strong>–</strong><em>&nbsp;</em></span></span>
+        
+      </a>
+    
+    </div>
+  </div>
+  
+  <div class="sg">
+    <a class="sg-head" href="../de/corno-alle-scale/" style="background-image:linear-gradient(90deg,rgba(9,22,36,.82),rgba(9,22,36,.25)),url('../static/photos/corno-enrico-640.jpg');background-position:center 50%">
+      <h3>Corno alle Scale e Doganaccia</h3><small>Emilia-Romagna · BO · Toscana · PT</small><span class="sg-more">Lifte, Webcams und Straße →</span></a>
+    <div class="sg-grid">
+    
+      <a class="spot sp-vetta" href="../de/punti/corno-alle-scale/">
+        <span class="sp-name"><b>Corno alle Scale</b> <small>1945 m · Gipfel</small></span>
+        <span class="sp-num"><b>0 cm</b> <small>bis Do</small></span>
+        
+        
+        <span class="sp-lead">Kein Schnee in den nächsten 5 Tagen.</span>
+        <span class="mini-icons strip5"><span title="Sonne und frische Luft">Heute<svg viewBox="0 0 64 64"><use href="#ic-sun-cold"/></svg><strong>–</strong><em>&nbsp;</em></span><span title="Sonne und frische Luft">Morgen<svg viewBox="0 0 64 64"><use href="#ic-sun-cold"/></svg><strong>–</strong><em>&nbsp;</em></span><span title="Sonne und Wolken">Di<svg viewBox="0 0 64 64"><use href="#ic-partly"/></svg><strong>–</strong><em>&nbsp;</em></span><span title="Bedeckt">Mi<svg viewBox="0 0 64 64"><use href="#ic-cloud"/></svg><strong>–</strong><em>&nbsp;</em></span><span title="Strahlender Sonnenschein">Do<svg viewBox="0 0 64 64"><use href="#ic-sun"/></svg><strong>–</strong><em>&nbsp;</em></span></span>
+        
+      </a>
+    
+      <a class="spot sp-piste" href="../de/punti/cavone/">
+        <span class="sp-name"><b>Cavone</b> <small>1422 m · Pisten</small></span>
+        <span class="sp-num"><b>0 cm</b> <small>bis Do</small></span>
+        
+        
+        <span class="sp-lead">Kein Schnee in den nächsten 5 Tagen.</span>
+        <span class="mini-icons strip5"><span title="Strahlender Sonnenschein">Heute<svg viewBox="0 0 64 64"><use href="#ic-sun"/></svg><strong>–</strong><em>&nbsp;</em></span><span title="Strahlender Sonnenschein">Morgen<svg viewBox="0 0 64 64"><use href="#ic-sun"/></svg><strong>–</strong><em>&nbsp;</em></span><span title="Sonne und Wolken">Di<svg viewBox="0 0 64 64"><use href="#ic-partly"/></svg><strong>–</strong><em>&nbsp;</em></span><span title="Bedeckt">Mi<svg viewBox="0 0 64 64"><use href="#ic-cloud"/></svg><strong>–</strong><em>&nbsp;</em></span><span title="Strahlender Sonnenschein">Do<svg viewBox="0 0 64 64"><use href="#ic-sun"/></svg><strong>–</strong><em>&nbsp;</em></span></span>
+        
+      </a>
+    
+      <a class="spot sp-vetta" href="../de/punti/croce-arcana/">
+        <span class="sp-name"><b>Croce Arcana</b> <small>1716 m · Gipfel</small></span>
+        <span class="sp-num"><b>0 cm</b> <small>bis Do</small></span>
+        
+        
+        <span class="sp-lead">Kein Schnee in den nächsten 5 Tagen.</span>
+        <span class="mini-icons strip5"><span title="Starker Wind am Grat">Heute<svg viewBox="0 0 64 64"><use href="#ic-wind"/></svg><strong>–</strong><em>&nbsp;</em></span><span title="Starker Wind am Grat">Morgen<svg viewBox="0 0 64 64"><use href="#ic-wind"/></svg><strong>–</strong><em>&nbsp;</em></span><span title="Sonne und Wolken">Di<svg viewBox="0 0 64 64"><use href="#ic-partly"/></svg><strong>–</strong><em>&nbsp;</em></span><span title="Starker Wind am Grat">Mi<svg viewBox="0 0 64 64"><use href="#ic-wind"/></svg><strong>–</strong><em>&nbsp;</em></span><span title="Starker Wind am Grat">Do<svg viewBox="0 0 64 64"><use href="#ic-wind"/></svg><strong>–</strong><em>&nbsp;</em></span></span>
+        
+      </a>
+    
+      <a class="spot sp-piste" href="../de/punti/doganaccia/">
+        <span class="sp-name"><b>Doganaccia</b> <small>1540 m · Pisten</small></span>
+        <span class="sp-num"><b>0 cm</b> <small>bis Do</small></span>
+        
+        
+        <span class="sp-lead">Kein Schnee in den nächsten 5 Tagen.</span>
+        <span class="mini-icons strip5"><span title="Starker Wind am Grat">Heute<svg viewBox="0 0 64 64"><use href="#ic-wind"/></svg><strong>–</strong><em>&nbsp;</em></span><span title="Starker Wind am Grat">Morgen<svg viewBox="0 0 64 64"><use href="#ic-wind"/></svg><strong>–</strong><em>&nbsp;</em></span><span title="Sonne und Wolken">Di<svg viewBox="0 0 64 64"><use href="#ic-partly"/></svg><strong>–</strong><em>&nbsp;</em></span><span title="Bedeckt">Mi<svg viewBox="0 0 64 64"><use href="#ic-cloud"/></svg><strong>–</strong><em>&nbsp;</em></span><span title="Strahlender Sonnenschein">Do<svg viewBox="0 0 64 64"><use href="#ic-sun"/></svg><strong>–</strong><em>&nbsp;</em></span></span>
+        
+      </a>
+    
+    </div>
+  </div>
+  
+  <div class="sg">
+    <a class="sg-head" href="../de/garfagnana/" style="background-image:linear-gradient(90deg,rgba(9,22,36,.82),rgba(9,22,36,.25)),url('../static/photos/sanpellegrino-enrico-640.jpg');background-position:center 50%">
+      <h3>Garfagnana</h3><small>Toskana · LU</small><span class="sg-more">Lifte, Webcams und Straße →</span></a>
+    <div class="sg-grid">
+    
+      <a class="spot sp-vetta" href="../de/punti/monte-prado/">
+        <span class="sp-name"><b>Monte Prado</b> <small>2054 m · Gipfel</small></span>
+        <span class="sp-num"><b>0 cm</b> <small>bis Do</small></span>
+        
+        
+        <span class="sp-lead">Kein Schnee in den nächsten 5 Tagen.</span>
+        <span class="mini-icons strip5"><span title="Starker Wind am Grat">Heute<svg viewBox="0 0 64 64"><use href="#ic-wind"/></svg><strong>–</strong><em>&nbsp;</em></span><span title="Sonne und frische Luft">Morgen<svg viewBox="0 0 64 64"><use href="#ic-sun-cold"/></svg><strong>–</strong><em>&nbsp;</em></span><span title="Sonne und Wolken">Di<svg viewBox="0 0 64 64"><use href="#ic-partly"/></svg><strong>–</strong><em>&nbsp;</em></span><span title="Bedeckt">Mi<svg viewBox="0 0 64 64"><use href="#ic-cloud"/></svg><strong>–</strong><em>&nbsp;</em></span><span title="Strahlender Sonnenschein">Do<svg viewBox="0 0 64 64"><use href="#ic-sun"/></svg><strong>–</strong><em>&nbsp;</em></span></span>
+        
+      </a>
+    
+      <a class="spot sp-piste" href="../de/punti/passo-radici/">
+        <span class="sp-name"><b>Passo delle Radici</b> <small>1529 m · Pisten</small></span>
+        <span class="sp-num"><b>0 cm</b> <small>bis Do</small></span>
+        
+        
+        <span class="sp-lead">Kein Schnee in den nächsten 5 Tagen.</span>
+        <span class="mini-icons strip5"><span title="Starker Wind am Grat">Heute<svg viewBox="0 0 64 64"><use href="#ic-wind"/></svg><strong>–</strong><em>&nbsp;</em></span><span title="Strahlender Sonnenschein">Morgen<svg viewBox="0 0 64 64"><use href="#ic-sun"/></svg><strong>–</strong><em>&nbsp;</em></span><span title="Sonne und Wolken">Di<svg viewBox="0 0 64 64"><use href="#ic-partly"/></svg><strong>–</strong><em>&nbsp;</em></span><span title="Bedeckt">Mi<svg viewBox="0 0 64 64"><use href="#ic-cloud"/></svg><strong>–</strong><em>&nbsp;</em></span><span title="Strahlender Sonnenschein">Do<svg viewBox="0 0 64 64"><use href="#ic-sun"/></svg><strong>–</strong><em>&nbsp;</em></span></span>
+        
+      </a>
+    
+      <a class="spot sp-piste" href="../de/punti/casone-profecchia/">
+        <span class="sp-name"><b>Casone di Profecchia</b> <small>1314 m · Pisten</small></span>
+        <span class="sp-num"><b>0 cm</b> <small>bis Do</small></span>
+        
+        
+        <span class="sp-lead">Kein Schnee in den nächsten 5 Tagen.</span>
+        <span class="mini-icons strip5"><span title="Starker Wind am Grat">Heute<svg viewBox="0 0 64 64"><use href="#ic-wind"/></svg><strong>–</strong><em>&nbsp;</em></span><span title="Strahlender Sonnenschein">Morgen<svg viewBox="0 0 64 64"><use href="#ic-sun"/></svg><strong>–</strong><em>&nbsp;</em></span><span title="Sonne und Wolken">Di<svg viewBox="0 0 64 64"><use href="#ic-partly"/></svg><strong>–</strong><em>&nbsp;</em></span><span title="Bedeckt">Mi<svg viewBox="0 0 64 64"><use href="#ic-cloud"/></svg><strong>–</strong><em>&nbsp;</em></span><span title="Strahlender Sonnenschein">Do<svg viewBox="0 0 64 64"><use href="#ic-sun"/></svg><strong>–</strong><em>&nbsp;</em></span></span>
+        
+      </a>
+    
+    </div>
+  </div>
+  
+  <div class="sg">
+    <a class="sg-head" href="../de/febbio/" style="background-image:linear-gradient(90deg,rgba(9,22,36,.82),rgba(9,22,36,.25)),url('../static/photos/cusna-inverno-640.jpg');background-position:center 80%">
+      <h3>Appennino reggiano</h3><small>Emilia-Romagna · RE</small><span class="sg-more">Lifte, Webcams und Straße →</span></a>
+    <div class="sg-grid">
+    
+      <a class="spot sp-vetta" href="../de/punti/monte-cusna/">
+        <span class="sp-name"><b>Monte Cusna</b> <small>2121 m · Gipfel</small></span>
+        <span class="sp-num"><b>0 cm</b> <small>bis Do</small></span>
+        
+        
+        <span class="sp-lead">Kein Schnee in den nächsten 5 Tagen.</span>
+        <span class="mini-icons strip5"><span title="Sonne und frische Luft">Heute<svg viewBox="0 0 64 64"><use href="#ic-sun-cold"/></svg><strong>–</strong><em>&nbsp;</em></span><span title="Sonne und frische Luft">Morgen<svg viewBox="0 0 64 64"><use href="#ic-sun-cold"/></svg><strong>–</strong><em>&nbsp;</em></span><span title="Sonne und Wolken">Di<svg viewBox="0 0 64 64"><use href="#ic-partly"/></svg><strong>–</strong><em>&nbsp;</em></span><span title="Starker Wind am Grat">Mi<svg viewBox="0 0 64 64"><use href="#ic-wind"/></svg><strong>–</strong><em>&nbsp;</em></span><span title="Starker Wind am Grat">Do<svg viewBox="0 0 64 64"><use href="#ic-wind"/></svg><strong>–</strong><em>&nbsp;</em></span></span>
+        
+      </a>
+    
+      <a class="spot sp-piste" href="../de/punti/cerreto-laghi/">
+        <span class="sp-name"><b>Cerreto Laghi</b> <small>1340 m · Pisten</small></span>
+        <span class="sp-num"><b>0 cm</b> <small>bis Do</small></span>
+        
+        
+        <span class="sp-lead">Kein Schnee in den nächsten 5 Tagen.</span>
+        <span class="mini-icons strip5"><span title="Strahlender Sonnenschein">Heute<svg viewBox="0 0 64 64"><use href="#ic-sun"/></svg><strong>–</strong><em>&nbsp;</em></span><span title="Strahlender Sonnenschein">Morgen<svg viewBox="0 0 64 64"><use href="#ic-sun"/></svg><strong>–</strong><em>&nbsp;</em></span><span title="Sonne und Wolken">Di<svg viewBox="0 0 64 64"><use href="#ic-partly"/></svg><strong>–</strong><em>&nbsp;</em></span><span title="Bedeckt">Mi<svg viewBox="0 0 64 64"><use href="#ic-cloud"/></svg><strong>–</strong><em>&nbsp;</em></span><span title="Strahlender Sonnenschein">Do<svg viewBox="0 0 64 64"><use href="#ic-sun"/></svg><strong>–</strong><em>&nbsp;</em></span></span>
+        
+      </a>
+    
+      <a class="spot sp-piste" href="../de/punti/febbio/">
+        <span class="sp-name"><b>Febbio</b> <small>1150 m · Pisten</small></span>
+        <span class="sp-num"><b>0 cm</b> <small>bis Do</small></span>
+        
+        
+        <span class="sp-lead">Kein Schnee in den nächsten 5 Tagen.</span>
+        <span class="mini-icons strip5"><span title="Strahlender Sonnenschein">Heute<svg viewBox="0 0 64 64"><use href="#ic-sun"/></svg><strong>–</strong><em>&nbsp;</em></span><span title="Strahlender Sonnenschein">Morgen<svg viewBox="0 0 64 64"><use href="#ic-sun"/></svg><strong>–</strong><em>&nbsp;</em></span><span title="Sonne und Wolken">Di<svg viewBox="0 0 64 64"><use href="#ic-partly"/></svg><strong>–</strong><em>&nbsp;</em></span><span title="Bedeckt">Mi<svg viewBox="0 0 64 64"><use href="#ic-cloud"/></svg><strong>–</strong><em>&nbsp;</em></span><span title="Strahlender Sonnenschein">Do<svg viewBox="0 0 64 64"><use href="#ic-sun"/></svg><strong>–</strong><em>&nbsp;</em></span></span>
+        
+      </a>
+    
+    </div>
+  </div>
+  
+  <p class="small muted">Weitere Gebiete: <a href="../de/abetone/">Abetone</a> · <a href="../de/cimone/">Cimone</a> · <a href="../de/le-polle/">Le Polle</a> · <a href="../de/cimoncino/">Cimoncino</a> · <a href="../de/doganaccia/">Doganaccia</a> · <a href="../de/corno-alle-scale/">Corno alle Scale</a> · <a href="../de/lago-scaffaiolo/">Lago Scaffaiolo</a> · <a href="../de/lago-santo/">Lago Santo</a> · <a href="../de/garfagnana/">Garfagnana</a> · <a href="../de/cerreto-laghi/">Cerreto Laghi</a> · <a href="../de/febbio/">Febbio</a></p>
+</section>
+
+
+
+
+<section class="wrap"><article class="punto">
+  <span class="kicker">Die Lage · Sonntag, 6. Dezember</span>
+  <h2>Beim Schnee ist Geduld gefragt, aber um Montag, 14. Dezember meldet sich der Winter</h2>
+  <h3>Die nächsten Tage</h3><p>Und das Wochenende? Sonntag, 6. Dezember: Fast überall gutes Wetter, nimm den bequemsten Ort.</p><h3>Der Trend, von Fr 11 bis Di 15</h3><p>Ab dem Wochenende: trockene Kälte wechselt sich mit trockene Tage mit normalen Temperaturen ab, mit Temperaturen in der Höhe um den Nullpunkt. Die Nachricht ist die Kälte: in zwei von drei Szenarien sinkt die Luft auf 1500 m unter −2 °C, vor allem um Montag, 14. Dezember, genau das, was die Beschneiung braucht. Schnee bleibt dagegen eine Wette: er erscheint in etwa 1 von 10 Szenarien, und der Tag, den man im Auge behalten sollte, ist Montag, 14. Dezember.</p>
+  <a class="punto-more" href="../de/tendenze/2026-12-06/">Ganzen Artikel lesen →</a>
+</article></section>
+
+
+<section class="wrap">
+  <a class="pg-banner" href="../de/pagella/">
+    <span class="pg-ico" aria-hidden="true">📊</span>
+    <span class="pg-txt">
+      <b>Zeugnis: wie oft wir richtig liegen</b>
+      
+      <span>Vorhersagen für morgen, letzte 33 Schneetage: 58% richtig · ECMWF roh 66%</span>
+      
+    </span>
+    <span class="pg-go" aria-hidden="true">→</span>
+  </a>
+</section>
+
+
+<section class="wrap" id="eventi">
+  <h2>🎟️ Veranstaltungen im Apennin</h2>
+  <p class="muted">Was in den nächsten Wochen in den Bergen los ist, aus offiziellen Quellen.</p>
+  <ul class="ev-list">
+    
+    <li><span class="ev-when">Sa 19 – Do 7</span>
+      <span class="ev-body"><a href="https://emiliaromagnaturismo.it/en/events/natale-al-cimone" rel="noopener" target="_blank"><b>Natale al Cimone!</b></a>
+      
+      <span class="muted small">Fanano · <a href="../de/cimone/#cosafare">Cimone</a></span></span></li>
+    
+  </ul>
+  
+  <p class="small muted">Veranstaltungen: offene Daten von Emilia-Romagna Turismo, Lizenz CC BY 4.0.</p>
+  <p class="ev-cta"><a class="btn small ghost" href="../de/segnala/">🎟️ Veranstaltest du etwas? Kostenlos melden</a></p>
+</section>
+
+
+<section class="wrap">
+  <div class="tg-band">
+    <div class="tg-band-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M21.9 4.3 18.7 19.4c-.2 1-.9 1.3-1.7.8l-4.8-3.5-2.3 2.2c-.3.3-.5.5-1 .5l.3-4.9 8.9-8c.4-.3-.1-.5-.6-.2L6.5 13.2 1.8 11.7c-1-.3-1-1 .2-1.5L20.5 3c.9-.3 1.6.2 1.4 1.3z"/></svg></div>
+    <div><h2>Das Kamm-Update, jeden Morgen auf Telegram</h2>
+    <p>Eine Nachricht am Tag mit allen Gebieten und ein Alarm, sobald Schnee kommt. Kostenlos, ohne E-Mail.</p></div>
+    <div class="tg-btns"><a class="btn tg" href="https://t.me/crinaleappennino" rel="noopener">Auf Telegram folgen</a>
+    <a class="btn ghost" href="https://t.me/crinaleappennino_bot?start" rel="noopener">🔔 Nur meine Orte</a>
+    <a class="btn ghost" href="../de/segnala-neve/">📍 Schnee melden</a></div>
+  </div>
+</section>
+
+
+
+<section class="wrap syn-sec">
+  <p class="kicker-dark">Kälte und Schnee, Tag für Tag</p>
+  <h2>🥶 Ab Samstag, 12. Dezember echte Kälte, aber trocken: gute Nächte für die Schneekanonen</h2>
+  <div class="syn-card">
+    <div class="syn-chart-wrap"><div class="syn-scroll"><svg viewBox="0 0 900 250" class="syn-chart" role="img" aria-label="Temperatur in 1.500 m"><rect x="26" y="22" width="704" height="41.1" fill="#fdf3e1"/><rect x="26" y="63.1" width="704" height="25.8" fill="#eaf4fd"/><rect x="26" y="88.9" width="704" height="99.1" fill="#d6e8fb"/><text x="754" y="46.6" class="zone z-mild">zu mild</text><text x="754" y="80.0" class="zone z-top">Schnee auf den Gipfeln</text><text x="754" y="142.5" class="zone z-low">Schnee in Skiorten</text><polygon points="26.0,42.8 104.2,58.2 182.4,42.0 260.7,35.6 338.9,33.2 417.1,32.3 495.3,49.0 573.6,58.5 651.8,51.3 730.0,48.5 730.0,177.7 651.8,135.4 573.6,143.6 495.3,120.1 417.1,69.3 338.9,58.8 260.7,81.2 182.4,61.3 104.2,72.4 26.0,70.4" fill="#64748b" opacity=".16"/><polyline points="26.0,70.4 104.2,72.4 182.4,51.8 260.7,67.3 338.9,47.7 417.1,54.8 495.3,93.1 573.6,109.8 651.8,105.1 730.0,97.2" fill="none" stroke="#0f2236" stroke-width="2.5" stroke-linejoin="round"/><circle cx="26.0" cy="70.4" r="3.5" fill="#0f2236"/><text x="26.0" y="61.4" text-anchor="middle" class="val">+2°</text><text x="26.0" y="208" text-anchor="middle" class="fall">🌗</text><text x="26.0" y="244" text-anchor="middle" class="day">So 6</text><circle cx="104.2" cy="72.4" r="3.5" fill="#0f2236"/><text x="104.2" y="63.4" text-anchor="middle" class="val">+2°</text><text x="104.2" y="208" text-anchor="middle" class="fall">🌗</text><text x="104.2" y="244" text-anchor="middle" class="day">Mo 7</text><circle cx="182.4" cy="51.8" r="3.5" fill="#0f2236"/><text x="182.4" y="42.8" text-anchor="middle" class="val">+4°</text><text x="182.4" y="208" text-anchor="middle" class="fall">🌗</text><text x="182.4" y="244" text-anchor="middle" class="day">Di 8</text><circle cx="260.7" cy="67.3" r="3.5" fill="#0f2236"/><text x="260.7" y="58.3" text-anchor="middle" class="val">+2°</text><text x="260.7" y="208" text-anchor="middle" class="fall">🌗</text><text x="260.7" y="244" text-anchor="middle" class="day">Mi 9</text><circle cx="338.9" cy="47.7" r="3.5" fill="#0f2236"/><text x="338.9" y="38.7" text-anchor="middle" class="val">+4°</text><text x="338.9" y="208" text-anchor="middle" class="fall">🌗</text><text x="338.9" y="244" text-anchor="middle" class="day">Do 10</text><circle cx="417.1" cy="54.8" r="3.5" fill="#0f2236"/><text x="417.1" y="45.8" text-anchor="middle" class="val">+3°</text><text x="417.1" y="208" text-anchor="middle" class="fall">🌗</text><text x="417.1" y="244" text-anchor="middle" class="day">Fr 11</text><circle cx="495.3" cy="93.1" r="3.5" fill="#0f2236"/><text x="495.3" y="84.1" text-anchor="middle" class="val">0°</text><text x="495.3" y="208" text-anchor="middle" class="fall">🌙</text><text x="495.3" y="244" text-anchor="middle" class="day">Sa 12</text><circle cx="573.6" cy="109.8" r="3.5" fill="#0f2236"/><text x="573.6" y="100.8" text-anchor="middle" class="val">-2°</text><text x="573.6" y="208" text-anchor="middle" class="fall">🌙</text><text x="573.6" y="244" text-anchor="middle" class="day">So 13</text><circle cx="651.8" cy="105.1" r="3.5" fill="#0f2236"/><text x="651.8" y="96.1" text-anchor="middle" class="val">-2°</text><text x="651.8" y="208" text-anchor="middle" class="fall">🌙</text><text x="651.8" y="244" text-anchor="middle" class="day">Mo 14</text><circle cx="730.0" cy="97.2" r="3.5" fill="#0f2236"/><text x="730.0" y="88.2" text-anchor="middle" class="val">-1°</text><text x="730.0" y="208" text-anchor="middle" class="fall">🌙</text><text x="730.0" y="244" text-anchor="middle" class="day">Di 15</text></svg></div><p class="muted small">Temperatur in 1.500 m: Im blauen Band kann Schnee bis zu den Talstationen fallen, im hellblauen werden die Gipfel weiß. Das graue Band zeigt die Uneinigkeit der Modelle; 🌙 gute Nacht für die Schneekanonen; 🌗 kalte Nacht nur unten und in Mulden, oben milde Luft: geringere Leistung.</p><p class="mite">🌡️ Dienstag, 8. Dezember: mildere Luft in der Höhe (bis 4 °C auf 1.500 m). Schneekanonen arbeiten am besten in Mulden und weiter oben.</p></div>
+    <div class="syn-days">
+    
+      <div class="syn-day v-dry">
+        <span class="sd-day">So 6</span>
+        <span class="sd-v">Trocken</span>
+        <span class="sd-mm muted small">🌗 Schneekanonen nur in Mulden</span>
+      </div>
+    
+      <div class="syn-day v-dry">
+        <span class="sd-day">Mo 7</span>
+        <span class="sd-v">Trocken</span>
+        <span class="sd-mm muted small">🌗 Schneekanonen nur in Mulden</span>
+      </div>
+    
+      <div class="syn-day v-dry">
+        <span class="sd-day">Di 8</span>
+        <span class="sd-v">Mild, trocken</span>
+        <span class="sd-mm muted small">🌗 Schneekanonen nur in Mulden</span>
+      </div>
+    
+      <div class="syn-day v-dry">
+        <span class="sd-day">Mi 9</span>
+        <span class="sd-v">Trocken</span>
+        <span class="sd-mm muted small">🌗 Schneekanonen nur in Mulden</span>
+      </div>
+    
+      <div class="syn-day v-dry">
+        <span class="sd-day">Do 10</span>
+        <span class="sd-v">Mild, trocken</span>
+        <span class="sd-mm muted small">🌗 Schneekanonen nur in Mulden</span>
+      </div>
+    
+      <div class="syn-day v-dry">
+        <span class="sd-day">Fr 11</span>
+        <span class="sd-v">Mild, trocken</span>
+        <span class="sd-mm muted small">🌗 Schneekanonen nur in Mulden</span>
+      </div>
+    
+      <div class="syn-day v-dry">
+        <span class="sd-day">Sa 12</span>
+        <span class="sd-v">Kalt, trocken</span>
+        <span class="sd-mm muted small">🌙 Schneekanonen</span>
+      </div>
+    
+      <div class="syn-day v-dry">
+        <span class="sd-day">So 13</span>
+        <span class="sd-v">Kalt, trocken</span>
+        <span class="sd-mm muted small">🌙 Schneekanonen</span>
+      </div>
+    
+      <div class="syn-day v-dry">
+        <span class="sd-day">Mo 14</span>
+        <span class="sd-v">Kalt, trocken</span>
+        <span class="sd-mm muted small">🌙 Schneekanonen</span>
+      </div>
+    
+      <div class="syn-day v-dry">
+        <span class="sd-day">Di 15</span>
+        <span class="sd-v">Kalt, trocken</span>
+        <span class="sd-mm muted small">🌙 Schneekanonen</span>
+      </div>
+    
+    </div>
+  </div>
+  <details class="tech syn-tech"><summary>🔬 Die Zahlen für Experten</summary>
+  <div class="scroll">
+  <table class="syn">
+    <tr><th>Tag</th><th>Wetterlage</th><th>T 1.500 m<br><small>ECMWF / GFS</small></th><th>Strömung</th><th>Für Schnee</th></tr>
+    
+    <tr><td>So 6</td><td>trockenes Wetter</td>
+      <td class="num">+2 / +3 °C</td>
+      <td>NO/O</td>
+      <td><span class="tag t-marginale">grenzwertig</span></td></tr>
+    
+    <tr><td>Mo 7</td><td>trockenes Wetter</td>
+      <td class="num">+2 / +2 °C</td>
+      <td>NO/O</td>
+      <td><span class="tag t-marginale">grenzwertig</span></td></tr>
+    
+    <tr><td>Di 8</td><td>trockenes Wetter</td>
+      <td class="num">+4 / +3 °C</td>
+      <td>NW/N</td>
+      <td><span class="tag t-sfavorevole">ungünstig</span></td></tr>
+    
+    <tr><td>Mi 9</td><td>trockenes Wetter</td>
+      <td class="num">+2 / +2 °C</td>
+      <td>NW/N</td>
+      <td><span class="tag t-marginale">grenzwertig</span></td></tr>
+    
+    <tr><td>Do 10</td><td>trockenes Wetter</td>
+      <td class="num">+4 / +4 °C</td>
+      <td>NW/N</td>
+      <td><span class="tag t-sfavorevole">ungünstig</span></td></tr>
+    
+    <tr><td>Fr 11</td><td>trockenes Wetter</td>
+      <td class="num">+3 / +3 °C</td>
+      <td>NW/N</td>
+      <td><span class="tag t-sfavorevole">ungünstig</span></td></tr>
+    
+    <tr><td>Sa 12</td><td>trockenes Wetter</td>
+      <td class="num">-2 / -2 °C</td>
+      <td>NO/O</td>
+      <td><span class="tag t-favorevole">günstig</span></td></tr>
+    
+    <tr><td>So 13</td><td>trockenes Wetter</td>
+      <td class="num">-5 / +0 °C</td>
+      <td>NW/N</td>
+      <td><span class="tag t-favorevole">günstig</span></td></tr>
+    
+    <tr><td>Mo 14</td><td>trockenes Wetter</td>
+      <td class="num">-4 / +1 °C</td>
+      <td>NW/N</td>
+      <td><span class="tag t-favorevole">günstig</span></td></tr>
+    
+    <tr><td>Di 15</td><td>trockenes Wetter</td>
+      <td class="num">-9 / +2 °C</td>
+      <td>NO/O</td>
+      <td><span class="tag t-favorevole">günstig</span></td></tr>
+    
+  </table>
+  </div></details>
+</section>
+
+<section class="wrap trend-sec" id="tendenza">
+  <p class="kicker-dark">Trend für 2 Wochen und mehr</p>
+  <h2>🌨️ Etwas Schneechance, vor allem in der Höhe, um Samstag, 19. Dezember</h2>
+  <p class="muted">8 Modelle und 297 Szenarien. Die ersten 5 Tage stammen aus unserer Berechnung Höhe für Höhe, dieselben Zahlen wie bei den Gebieten; danach zählen wir, wie viele von 100 Szenarien Schnee oder Kälte zeigen. <a href="../de/come-funziona/">Einfach erklärt →</a></p>
+  <div class="phases">
+  
+    <div class="phase pc">
+      <span class="pc-when">Nächste 5 Tage · So 6 – Do 10</span>
+      <div class="pc-top"><span class="pc-emoji" aria-hidden="true">☀️</span><b class="pc-head">Trockenes Wetter</b></div>
+      
+      
+      <ul class="pc-rows">
+        <li><span>🏔️ Am Gipfel <small>Monte Gomito 1892 m</small></span><b>0 cm</b></li>
+        <li><span>🎿 An den Talstationen </span><b>nichts</b></li>
+        <li><span>❄️ Schneefallgrenze</span><b>–</b></li>
+      </ul>
+      <p class="pc-foot">physikalische Berechnung Stunde für Stunde</p>
+      
+      
+    </div>
+  
+    <div class="phase pc">
+      <span class="pc-when">Tag 6 bis 10 · Fr 11 – Di 15</span>
+      <div class="pc-top"><span class="pc-emoji" aria-hidden="true">🥶</span><b class="pc-head">Echte Kälte: wahrscheinlich</b></div>
+      <span class="pc-tag pc-cold">Kälte um Montag, 14. Dezember</span>
+      
+      <ul class="pc-bars">
+        
+        <li><span>Schnee in den Skiorten</span><i class="pc-bar b-low"><em style="width:9%"></em></i><b>9 von 100</b></li>
+        
+        <li><span>Schnee oben</span><i class="pc-bar b-top"><em style="width:14%"></em></i><b>14 von 100</b></li>
+        
+        <li><span>Echte Kälte</span><i class="pc-bar b-cold"><em style="width:69%"></em></i><b>69 von 100</b></li>
+        
+      </ul>
+      <p class="pc-foot">🌡️ 0 °C in 1.500 m · noch unsicher</p>
+      
+      <details class="ph-models"><summary>Modell für Modell</summary>
+        <table><tr><th></th><th>Schnee</th><th>Kalt</th><th>°C</th></tr>
+        <tr><td><i style="background:#0f2236"></i>ECMWF IFS</td><td><b>16%</b></td><td>75%</td><td>-2</td></tr><tr><td><i style="background:#475569"></i>ECMWF AIFS</td><td><b>16%</b></td><td>35%</td><td>+1</td></tr><tr><td><i style="background:#dc2626"></i>GFS</td><td><b>12%</b></td><td>42%</td><td>-0</td></tr><tr><td><i style="background:#ea580c"></i>GEM</td><td><b>13%</b></td><td>55%</td><td>-1</td></tr><tr><td><i style="background:#7c3aed"></i>WeatherNext 2</td><td><b>12%</b></td><td>25%</td><td>+2</td></tr><tr><td><i style="background:#16a34a"></i>ICON</td><td><b>11%</b></td><td>41%</td><td>+2</td></tr><tr><td><i style="background:#0891b2"></i>UK Met Office</td><td><b>2%</b></td><td>9%</td><td>+4</td></tr>
+        </table></details>
+    </div>
+  
+    <div class="phase pc">
+      <span class="pc-when">Tag 11 bis 15 · Mi 16 – So 20</span>
+      <div class="pc-top"><span class="pc-emoji" aria-hidden="true">🥶</span><b class="pc-head">Echte Kälte: möglich</b></div>
+      <span class="pc-tag pc-cold">Kälte um Mittwoch, 16. Dezember</span>
+      
+      <ul class="pc-bars">
+        
+        <li><span>Schnee in den Skiorten</span><i class="pc-bar b-low"><em style="width:10%"></em></i><b>10 von 100</b></li>
+        
+        <li><span>Schnee oben</span><i class="pc-bar b-top"><em style="width:25%"></em></i><b>25 von 100</b></li>
+        
+        <li><span>Echte Kälte</span><i class="pc-bar b-cold"><em style="width:48%"></em></i><b>48 von 100</b></li>
+        
+      </ul>
+      <p class="pc-foot">🌡️ +1 °C in 1.500 m · noch unsicher</p>
+      
+      <details class="ph-models"><summary>Modell für Modell</summary>
+        <table><tr><th></th><th>Schnee</th><th>Kalt</th><th>°C</th></tr>
+        <tr><td><i style="background:#0f2236"></i>ECMWF IFS</td><td><b>25%</b></td><td>39%</td><td>+0</td></tr><tr><td><i style="background:#475569"></i>ECMWF AIFS</td><td><b>25%</b></td><td>23%</td><td>+2</td></tr><tr><td><i style="background:#dc2626"></i>GFS</td><td><b>28%</b></td><td>35%</td><td>+0</td></tr><tr><td><i style="background:#ea580c"></i>GEM</td><td><b>30%</b></td><td>33%</td><td>+1</td></tr><tr><td><i style="background:#7c3aed"></i>WeatherNext 2</td><td><b>17%</b></td><td>31%</td><td>+1</td></tr>
+        </table></details>
+    </div>
+  
+    <div class="phase pc">
+      <span class="pc-when">Tag 16 bis 30 · Mo 21 – Mo 4</span>
+      <div class="pc-top"><span class="pc-emoji" aria-hidden="true">🥶</span><b class="pc-head">Echte Kälte: eine Möglichkeit</b></div>
+      <span class="pc-tag pc-cold">Kälte um Freitag, 1. Januar</span>
+      
+      <ul class="pc-bars">
+        
+        <li><span>Schnee in den Skiorten</span><i class="pc-bar b-low"><em style="width:10%"></em></i><b>10 von 100</b></li>
+        
+        <li><span>Schnee oben</span><i class="pc-bar b-top"><em style="width:28%"></em></i><b>28 von 100</b></li>
+        
+        <li><span>Echte Kälte</span><i class="pc-bar b-cold"><em style="width:32%"></em></i><b>32 von 100</b></li>
+        
+      </ul>
+      <p class="pc-foot">🌡️ +1 °C in 1.500 m · noch unsicher</p>
+      
+      <details class="ph-models"><summary>Modell für Modell</summary>
+        <table><tr><th></th><th>Schnee</th><th>Kalt</th><th>°C</th></tr>
+        <tr><td><i style="background:#dc2626"></i>GFS</td><td><b>31%</b></td><td>26%</td><td>+1</td></tr><tr><td><i style="background:#ea580c"></i>GEM</td><td><b>22%</b></td><td>22%</td><td>+2</td></tr>
+        </table></details>
+    </div>
+  
+  </div>
+  <div class="bigpic"><h3>🌍 Die Großwetterlage: Atlantik, Arktis und Stratosphäre</h3>
+    <p><b>Die Großwetterlage ist neutral: kein klarer Trend.</b></p><p class="small">NAO um null in der zweiten Woche: kein klarer Trend zu Kälte oder Hochdruck (13 negative, 32 positive von 100 Szenarien).</p><p class="small">Polarwirbel im Normalbereich (31 m/s): kein besonderes Signal aus der Stratosphäre.</p>
+    <p class="small muted">NAO- und AO-Indizes: NOAA Climate Prediction Center (GEFS-Ensemble). Polarwirbel: Wind in 10 hPa am 60. Breitengrad, aus GFS.</p></div>
+  <p class="small">🎲 Was bedeutet „Szenarien von 100“? <a href="../de/come-funziona/">Wie Vorhersagen funktionieren – einfach erklärt →</a></p>
+  <div class="syn-card trend-chart"><svg viewBox="0 0 900 250" class="syn-chart" role="img" aria-label="Temperaturtrend in 1.500 m"><rect x="30" y="93.6" width="840" height="68.4" fill="#dbeafe" opacity=".7"/><line x1="30" x2="870" y1="93.6" y2="93.6" stroke="#2563eb" stroke-width="1.5"/><text x="34" y="107.6" class="lbl snow">❄ Schnee bis in die Orte unter 0 °C</text><line x1="30" x2="870" y1="93.6" y2="93.6" stroke="#94a3b8" stroke-dasharray="3 4"/><polygon points="30.0,55.2 59.0,66.1 87.9,55.4 116.9,47.9 145.9,42.8 174.8,39.9 203.8,46.8 232.8,56.5 261.7,42.7 290.7,30.9 319.7,37.0 348.6,45.6 377.6,52.4 406.6,50.2 435.5,42.8 464.5,39.0 493.4,55.4 522.4,31.9 551.4,47.6 580.3,38.8 609.3,40.1 638.3,45.7 667.2,39.3 696.2,48.7 725.2,47.0 754.1,48.9 783.1,45.8 812.1,55.0 841.0,19.9 870.0,46.2 870.0,126.2 841.0,122.6 812.1,132.4 783.1,129.4 754.1,138.3 725.2,130.3 696.2,112.8 667.2,113.6 638.3,104.8 609.3,114.6 580.3,117.2 551.4,117.5 522.4,124.3 493.4,111.0 464.5,112.5 435.5,109.1 406.6,115.1 377.6,119.0 348.6,135.3 319.7,143.9 290.7,149.0 261.7,151.7 232.8,154.1 203.8,140.9 174.8,99.5 145.9,79.5 116.9,91.8 87.9,75.7 59.0,81.3 30.0,79.9" fill="#0f2236" opacity=".09"/><rect x="450.0" y="6" width="420.0" height="156" fill="#fff" opacity=".45"/><text x="456.0" y="20" class="lbl">nur GFS und GEM</text><polyline points="30.0,73.9 59.0,76.7 87.9,64.4 116.9,76.4 145.9,61.2 174.8,74.6 203.8,117.4 232.8,130.2 261.7,117.5 290.7,106.5 319.7,103.9 348.6,97.0 377.6,92.2 406.6,84.6 435.5,79.9" fill="none" stroke="#0f2236" stroke-width="2.6" stroke-linejoin="round" opacity="1"/><polyline points="30.0,71.3 59.0,74.7 87.9,60.4 116.9,68.3 145.9,57.4 174.8,57.6 203.8,82.0 232.8,95.3 261.7,94.8 290.7,91.8 319.7,84.8 348.6,80.5 377.6,77.7 406.6,73.0 435.5,71.0" fill="none" stroke="#475569" stroke-width="1.6" stroke-linejoin="round" opacity="0.85"/><polyline points="30.0,58.4 59.0,71.7 87.9,72.6 116.9,87.7 145.9,70.6 174.8,78.6 203.8,86.7 232.8,105.0 261.7,111.0 290.7,105.5 319.7,96.4 348.6,95.5 377.6,94.9 406.6,87.9 435.5,78.0 464.5,77.2 493.4,82.3 522.4,85.8 551.4,84.0 580.3,86.7 609.3,80.8 638.3,81.7 667.2,82.0 696.2,80.4 725.2,85.1 754.1,84.4 783.1,85.4 812.1,87.1 841.0,90.6 870.0,89.9" fill="none" stroke="#dc2626" stroke-width="1.6" stroke-linejoin="round" opacity="0.85"/><polyline points="30.0,60.0 59.0,70.2 87.9,69.6 116.9,81.7 145.9,59.0 174.8,77.8 203.8,116.1 232.8,113.4 261.7,100.9 290.7,101.8 319.7,91.8 348.6,87.3 377.6,87.4 406.6,80.7 435.5,77.7 464.5,75.8 493.4,75.7 522.4,71.4 551.4,68.9 580.3,72.5 609.3,72.1 638.3,70.4 667.2,71.5 696.2,76.4 725.2,86.1 754.1,81.4 783.1,79.5 812.1,83.8 841.0,79.0 870.0,80.9" fill="none" stroke="#ea580c" stroke-width="1.6" stroke-linejoin="round" opacity="0.85"/><polyline points="30.0,72.1 59.0,74.0 87.9,60.7 116.9,69.6 145.9,54.2 174.8,56.8 203.8,75.9 232.8,85.4 261.7,90.3 290.7,94.0 319.7,96.9 348.6,92.4 377.6,83.9 406.6,76.1 435.5,72.1 464.5,69.8" fill="none" stroke="#7c3aed" stroke-width="1.6" stroke-linejoin="round" opacity="0.85"/><polyline points="30.0,75.4 59.0,75.6 87.9,61.3 116.9,61.8 145.9,55.4 174.8,50.4 203.8,84.0 232.8,97.3" fill="none" stroke="#16a34a" stroke-width="1.6" stroke-linejoin="round" opacity="0.85"/><polyline points="30.0,77.8 59.0,72.5 87.9,59.6 116.9,53.0 145.9,51.1 174.8,53.2 203.8,63.1 232.8,70.4 261.7,64.9 290.7,62.8 319.7,73.4" fill="none" stroke="#0891b2" stroke-width="1.6" stroke-linejoin="round" opacity="0.85"/><polyline points="30.0,72.7 59.0,78.1 87.9,57.8 116.9,61.3 145.9,54.8 174.8,60.6" fill="none" stroke="#be185d" stroke-width="1.6" stroke-linejoin="round" opacity="0.85"/><rect x="21.0" y="180.2" width="18.0" height="21.8" fill="#cbd5e1"/><rect x="21.0" y="172.0" width="18.0" height="8.2" fill="#fbbf24"/><text x="30.0" y="244" text-anchor="middle" class="day">So 6</text><rect x="50.0" y="175.8" width="18.0" height="26.2" fill="#cbd5e1"/><rect x="50.0" y="172.0" width="18.0" height="3.8" fill="#fbbf24"/><rect x="79.0" y="197.1" width="18.0" height="4.9" fill="#cbd5e1"/><rect x="79.0" y="172.0" width="18.0" height="25.1" fill="#fbbf24"/><rect x="107.9" y="201.8" width="18.0" height="0.2" fill="#2563eb"/><rect x="107.9" y="201.6" width="18.0" height="0.2" fill="#60a5fa"/><rect x="107.9" y="182.7" width="18.0" height="18.9" fill="#cbd5e1"/><rect x="107.9" y="172.0" width="18.0" height="10.7" fill="#fbbf24"/><rect x="136.9" y="201.6" width="18.0" height="0.4" fill="#2563eb"/><rect x="136.9" y="201.4" width="18.0" height="0.2" fill="#60a5fa"/><rect x="136.9" y="198.5" width="18.0" height="3.0" fill="#cbd5e1"/><rect x="136.9" y="172.0" width="18.0" height="26.5" fill="#fbbf24"/><text x="145.9" y="244" text-anchor="middle" class="day">Do 10</text><rect x="165.8" y="200.2" width="18.0" height="1.8" fill="#2563eb"/><rect x="165.8" y="197.5" width="18.0" height="2.7" fill="#60a5fa"/><rect x="165.8" y="196.1" width="18.0" height="1.4" fill="#94a3b8"/><rect x="165.8" y="194.0" width="18.0" height="2.1" fill="#a5b4fc"/><rect x="165.8" y="187.7" width="18.0" height="6.2" fill="#cbd5e1"/><rect x="165.8" y="172.0" width="18.0" height="15.7" fill="#fbbf24"/><rect x="194.8" y="197.6" width="18.0" height="4.4" fill="#2563eb"/><rect x="194.8" y="196.9" width="18.0" height="0.7" fill="#60a5fa"/><rect x="194.8" y="196.6" width="18.0" height="0.3" fill="#94a3b8"/><rect x="194.8" y="185.0" width="18.0" height="11.6" fill="#a5b4fc"/><rect x="194.8" y="176.0" width="18.0" height="8.9" fill="#cbd5e1"/><rect x="194.8" y="172.0" width="18.0" height="4.0" fill="#fbbf24"/><rect x="223.8" y="200.3" width="18.0" height="1.7" fill="#2563eb"/><rect x="223.8" y="199.3" width="18.0" height="1.1" fill="#60a5fa"/><rect x="223.8" y="198.5" width="18.0" height="0.7" fill="#94a3b8"/><rect x="223.8" y="180.6" width="18.0" height="17.9" fill="#a5b4fc"/><rect x="223.8" y="174.1" width="18.0" height="6.5" fill="#cbd5e1"/><rect x="223.8" y="172.0" width="18.0" height="2.1" fill="#fbbf24"/><rect x="252.7" y="198.5" width="18.0" height="3.5" fill="#2563eb"/><rect x="252.7" y="196.9" width="18.0" height="1.7" fill="#60a5fa"/><rect x="252.7" y="196.6" width="18.0" height="0.2" fill="#94a3b8"/><rect x="252.7" y="179.2" width="18.0" height="17.4" fill="#a5b4fc"/><rect x="252.7" y="174.9" width="18.0" height="4.3" fill="#cbd5e1"/><rect x="252.7" y="172.0" width="18.0" height="2.9" fill="#fbbf24"/><text x="261.7" y="244" text-anchor="middle" class="day">Mo 14</text><rect x="281.7" y="199.7" width="18.0" height="2.3" fill="#2563eb"/><rect x="281.7" y="199.1" width="18.0" height="0.6" fill="#60a5fa"/><rect x="281.7" y="198.9" width="18.0" height="0.2" fill="#94a3b8"/><rect x="281.7" y="184.5" width="18.0" height="14.5" fill="#a5b4fc"/><rect x="281.7" y="176.7" width="18.0" height="7.8" fill="#cbd5e1"/><rect x="281.7" y="172.0" width="18.0" height="4.7" fill="#fbbf24"/><rect x="310.7" y="200.8" width="18.0" height="1.2" fill="#2563eb"/><rect x="310.7" y="200.3" width="18.0" height="0.6" fill="#60a5fa"/><rect x="310.7" y="199.3" width="18.0" height="1.0" fill="#94a3b8"/><rect x="310.7" y="186.0" width="18.0" height="13.3" fill="#a5b4fc"/><rect x="310.7" y="178.0" width="18.0" height="8.0" fill="#cbd5e1"/><rect x="310.7" y="172.0" width="18.0" height="6.0" fill="#fbbf24"/><rect x="339.6" y="199.0" width="18.0" height="3.0" fill="#2563eb"/><rect x="339.6" y="197.1" width="18.0" height="1.9" fill="#60a5fa"/><rect x="339.6" y="195.3" width="18.0" height="1.8" fill="#94a3b8"/><rect x="339.6" y="185.8" width="18.0" height="9.5" fill="#a5b4fc"/><rect x="339.6" y="177.2" width="18.0" height="8.6" fill="#cbd5e1"/><rect x="339.6" y="172.0" width="18.0" height="5.2" fill="#fbbf24"/><rect x="368.6" y="198.7" width="18.0" height="3.3" fill="#2563eb"/><rect x="368.6" y="193.4" width="18.0" height="5.3" fill="#60a5fa"/><rect x="368.6" y="190.0" width="18.0" height="3.4" fill="#94a3b8"/><rect x="368.6" y="183.2" width="18.0" height="6.8" fill="#a5b4fc"/><rect x="368.6" y="174.9" width="18.0" height="8.3" fill="#cbd5e1"/><rect x="368.6" y="172.0" width="18.0" height="2.9" fill="#fbbf24"/><text x="377.6" y="244" text-anchor="middle" class="day">Fr 18</text><rect x="397.6" y="198.5" width="18.0" height="3.5" fill="#2563eb"/><rect x="397.6" y="190.5" width="18.0" height="8.0" fill="#60a5fa"/><rect x="397.6" y="185.8" width="18.0" height="4.7" fill="#94a3b8"/><rect x="397.6" y="182.4" width="18.0" height="3.4" fill="#a5b4fc"/><rect x="397.6" y="176.2" width="18.0" height="6.2" fill="#cbd5e1"/><rect x="397.6" y="172.0" width="18.0" height="4.2" fill="#fbbf24"/><rect x="426.5" y="198.0" width="18.0" height="4.0" fill="#2563eb"/><rect x="426.5" y="190.9" width="18.0" height="7.1" fill="#60a5fa"/><rect x="426.5" y="184.1" width="18.0" height="6.8" fill="#94a3b8"/><rect x="426.5" y="181.7" width="18.0" height="2.4" fill="#a5b4fc"/><rect x="426.5" y="176.9" width="18.0" height="4.8" fill="#cbd5e1"/><rect x="426.5" y="172.0" width="18.0" height="4.9" fill="#fbbf24"/><rect x="455.5" y="199.9" width="18.0" height="2.1" fill="#2563eb"/><rect x="455.5" y="193.8" width="18.0" height="6.1" fill="#60a5fa"/><rect x="455.5" y="187.8" width="18.0" height="6.0" fill="#94a3b8"/><rect x="455.5" y="185.0" width="18.0" height="2.8" fill="#a5b4fc"/><rect x="455.5" y="178.2" width="18.0" height="6.9" fill="#cbd5e1"/><rect x="455.5" y="172.0" width="18.0" height="6.2" fill="#fbbf24"/><rect x="484.5" y="198.1" width="18.0" height="3.9" fill="#2563eb"/><rect x="484.5" y="190.9" width="18.0" height="7.1" fill="#60a5fa"/><rect x="484.5" y="186.5" width="18.0" height="4.5" fill="#94a3b8"/><rect x="484.5" y="182.0" width="18.0" height="4.5" fill="#a5b4fc"/><rect x="484.5" y="175.7" width="18.0" height="6.3" fill="#cbd5e1"/><rect x="484.5" y="172.0" width="18.0" height="3.7" fill="#fbbf24"/><text x="493.4" y="244" text-anchor="middle" class="day">Di 22</text><rect x="513.4" y="198.6" width="18.0" height="3.4" fill="#2563eb"/><rect x="513.4" y="192.1" width="18.0" height="6.5" fill="#60a5fa"/><rect x="513.4" y="186.8" width="18.0" height="5.3" fill="#94a3b8"/><rect x="513.4" y="183.9" width="18.0" height="2.9" fill="#a5b4fc"/><rect x="513.4" y="177.8" width="18.0" height="6.1" fill="#cbd5e1"/><rect x="513.4" y="172.0" width="18.0" height="5.8" fill="#fbbf24"/><rect x="542.4" y="200.9" width="18.0" height="1.1" fill="#2563eb"/><rect x="542.4" y="194.4" width="18.0" height="6.5" fill="#60a5fa"/><rect x="542.4" y="188.6" width="18.0" height="5.8" fill="#94a3b8"/><rect x="542.4" y="184.4" width="18.0" height="4.2" fill="#a5b4fc"/><rect x="542.4" y="178.8" width="18.0" height="5.5" fill="#cbd5e1"/><rect x="542.4" y="172.0" width="18.0" height="6.8" fill="#fbbf24"/><rect x="571.4" y="199.6" width="18.0" height="2.4" fill="#2563eb"/><rect x="571.4" y="194.9" width="18.0" height="4.7" fill="#60a5fa"/><rect x="571.4" y="188.9" width="18.0" height="6.1" fill="#94a3b8"/><rect x="571.4" y="183.6" width="18.0" height="5.2" fill="#a5b4fc"/><rect x="571.4" y="176.5" width="18.0" height="7.1" fill="#cbd5e1"/><rect x="571.4" y="172.0" width="18.0" height="4.5" fill="#fbbf24"/><rect x="600.3" y="197.0" width="18.0" height="5.0" fill="#2563eb"/><rect x="600.3" y="189.6" width="18.0" height="7.4" fill="#60a5fa"/><rect x="600.3" y="184.1" width="18.0" height="5.5" fill="#94a3b8"/><rect x="600.3" y="181.5" width="18.0" height="2.6" fill="#a5b4fc"/><rect x="600.3" y="177.0" width="18.0" height="4.5" fill="#cbd5e1"/><rect x="600.3" y="172.0" width="18.0" height="5.0" fill="#fbbf24"/><text x="609.3" y="244" text-anchor="middle" class="day">Sa 26</text><rect x="629.3" y="200.7" width="18.0" height="1.3" fill="#2563eb"/><rect x="629.3" y="193.9" width="18.0" height="6.8" fill="#60a5fa"/><rect x="629.3" y="187.8" width="18.0" height="6.1" fill="#94a3b8"/><rect x="629.3" y="183.6" width="18.0" height="4.2" fill="#a5b4fc"/><rect x="629.3" y="176.2" width="18.0" height="7.4" fill="#cbd5e1"/><rect x="629.3" y="172.0" width="18.0" height="4.2" fill="#fbbf24"/><rect x="658.3" y="200.2" width="18.0" height="1.8" fill="#2563eb"/><rect x="658.3" y="194.1" width="18.0" height="6.0" fill="#60a5fa"/><rect x="658.3" y="188.6" width="18.0" height="5.6" fill="#94a3b8"/><rect x="658.3" y="185.7" width="18.0" height="2.9" fill="#a5b4fc"/><rect x="658.3" y="174.4" width="18.0" height="11.3" fill="#cbd5e1"/><rect x="658.3" y="172.0" width="18.0" height="2.4" fill="#fbbf24"/><rect x="687.2" y="199.4" width="18.0" height="2.6" fill="#2563eb"/><rect x="687.2" y="194.1" width="18.0" height="5.2" fill="#60a5fa"/><rect x="687.2" y="189.9" width="18.0" height="4.2" fill="#94a3b8"/><rect x="687.2" y="185.7" width="18.0" height="4.2" fill="#a5b4fc"/><rect x="687.2" y="176.8" width="18.0" height="8.9" fill="#cbd5e1"/><rect x="687.2" y="172.0" width="18.0" height="4.8" fill="#fbbf24"/><rect x="716.2" y="196.2" width="18.0" height="5.8" fill="#2563eb"/><rect x="716.2" y="191.0" width="18.0" height="5.2" fill="#60a5fa"/><rect x="716.2" y="187.8" width="18.0" height="3.2" fill="#94a3b8"/><rect x="716.2" y="184.9" width="18.0" height="2.9" fill="#a5b4fc"/><rect x="716.2" y="179.4" width="18.0" height="5.5" fill="#cbd5e1"/><rect x="716.2" y="172.0" width="18.0" height="7.4" fill="#fbbf24"/><text x="725.2" y="244" text-anchor="middle" class="day">Mi 30</text><rect x="745.2" y="197.5" width="18.0" height="4.5" fill="#2563eb"/><rect x="745.2" y="193.9" width="18.0" height="3.7" fill="#60a5fa"/><rect x="745.2" y="189.6" width="18.0" height="4.3" fill="#94a3b8"/><rect x="745.2" y="184.6" width="18.0" height="5.0" fill="#a5b4fc"/><rect x="745.2" y="177.8" width="18.0" height="6.8" fill="#cbd5e1"/><rect x="745.2" y="172.0" width="18.0" height="5.8" fill="#fbbf24"/><rect x="774.1" y="197.8" width="18.0" height="4.2" fill="#2563eb"/><rect x="774.1" y="193.3" width="18.0" height="4.5" fill="#60a5fa"/><rect x="774.1" y="186.4" width="18.0" height="6.9" fill="#94a3b8"/><rect x="774.1" y="180.7" width="18.0" height="5.8" fill="#a5b4fc"/><rect x="774.1" y="178.0" width="18.0" height="2.6" fill="#cbd5e1"/><rect x="774.1" y="172.0" width="18.0" height="6.0" fill="#fbbf24"/><rect x="803.1" y="197.5" width="18.0" height="4.5" fill="#2563eb"/><rect x="803.1" y="193.3" width="18.0" height="4.2" fill="#60a5fa"/><rect x="803.1" y="190.4" width="18.0" height="2.9" fill="#94a3b8"/><rect x="803.1" y="183.0" width="18.0" height="7.4" fill="#a5b4fc"/><rect x="803.1" y="179.9" width="18.0" height="3.2" fill="#cbd5e1"/><rect x="803.1" y="172.0" width="18.0" height="7.9" fill="#fbbf24"/><rect x="832.1" y="200.4" width="18.0" height="1.6" fill="#2563eb"/><rect x="832.1" y="195.7" width="18.0" height="4.7" fill="#60a5fa"/><rect x="832.1" y="192.2" width="18.0" height="3.4" fill="#94a3b8"/><rect x="832.1" y="185.1" width="18.0" height="7.1" fill="#a5b4fc"/><rect x="832.1" y="178.3" width="18.0" height="6.8" fill="#cbd5e1"/><rect x="832.1" y="172.0" width="18.0" height="6.3" fill="#fbbf24"/><text x="841.0" y="244" text-anchor="middle" class="day">So 3</text><rect x="861.0" y="201.5" width="18.0" height="0.5" fill="#2563eb"/><rect x="861.0" y="197.2" width="18.0" height="4.2" fill="#60a5fa"/><rect x="861.0" y="192.7" width="18.0" height="4.5" fill="#94a3b8"/><rect x="861.0" y="185.7" width="18.0" height="7.1" fill="#a5b4fc"/><rect x="861.0" y="176.7" width="18.0" height="8.9" fill="#cbd5e1"/><rect x="861.0" y="172.0" width="18.0" height="4.7" fill="#fbbf24"/></svg>
+    <p class="legend"><span><i style="background:#0f2236;height:3px"></i>ECMWF IFS</span><span><i style="background:#475569;height:3px"></i>ECMWF AIFS</span><span><i style="background:#dc2626;height:3px"></i>GFS</span><span><i style="background:#ea580c;height:3px"></i>GEM</span><span><i style="background:#7c3aed;height:3px"></i>WeatherNext 2</span><span><i style="background:#16a34a;height:3px"></i>ICON</span><span><i style="background:#0891b2;height:3px"></i>UK Met Office</span><span><i style="background:#be185d;height:3px"></i>ICON-CH2</span></p>
+    <p class="legend"><span><i style="background:#2563eb"></i>Schnee bis in die Skiorte</span><span><i style="background:#60a5fa"></i>Schnee oben</span><span><i style="background:#94a3b8"></i>Wechselhaft, Schnee nur in großer Höhe</span><span><i style="background:#a5b4fc"></i>Kalt und trocken</span><span><i style="background:#cbd5e1"></i>Trocken, Temperaturen im Normalbereich</span><span><i style="background:#fbbf24"></i>Trocken und mild</span></p>
+    <p class="muted small">Jede Linie ist das mittlere Szenario eines Modells für die Temperatur in 1.500 m; das graue Band umfasst fast alle Szenarien. Die Balken unten zeigen Tag für Tag, wie sich die Szenarien auf die Wettertypen verteilen. ICON, UK Met Office und MeteoSchweiz liefern die auf 1.500 m berechnete Bodentemperatur.</p>
+  </div>
+  <p class="art-link"><a class="btn small" href="../de/tendenze/2026-12-06/">📰 Die ganze Analyse lesen: Beim Schnee ist Geduld gefragt, aber um Montag, 14. Dezember meldet sich der Winter</a></p>
+</section>
+
+
+
+
+<section class="wrap promo">
+  <div>
+    <h2>Du arbeitest in den Bergen?</h2>
+    <p>Verleih, Skischulen, Hütten und Hotels: Erreiche alle, die vor der Abfahrt den Schnee checken. Sponsorplätze pro Skigebiet ab wenigen Euro am Tag.</p>
+  </div>
+  <span class="promo-btns"><a class="btn" href="../de/sponsor/">Plätze ansehen</a> <a class="btn ghost" href="../de/widget/">🧩 Gratis-Widget für deine Website</a></span>
+</section>
+
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <p class="foot-brand"><img src="../static/brand/mark.svg" alt="" width="44" height="44"><span><b>Crinale</b><br><small>Schneevorhersage für den toskanisch-emilianischen Apennin, Höhe für Höhe</small></span></p>
+    <p class="follow">Folge uns:
+      <a class="btn small tg" href="https://t.me/crinaleappennino" rel="noopener">Telegram</a>
+      <a class="btn small wa" href="https://whatsapp.com/channel/0029Vb9pWxjGZNCmNNe7Q32v" rel="noopener">WhatsApp</a></p>
+    <p><strong>Crinale</strong> · Schneevorhersage für den toskanisch-emilianischen Apennin, Höhe für Höhe. Aktualisiert am 06/12/2026 16:56.</p>
+    <p class="small">Automatisch erstellte Vorhersagen aus frei verfügbaren numerischen Modellen (ItaliaMeteo-ARPAE ICON-2I, MeteoSchweiz ICON-CH, DWD ICON, Météo-France AROME, ECMWF, NOAA GFS) über <a href="https://open-meteo.com/">Open-Meteo</a>, Lizenz CC BY 4.0. Es sind Richtwerte, die weder offizielle Lageberichte noch die Mitteilungen der Liftbetreiber ersetzen, die allein für Öffnungen, Pisten und Schneelage maßgeblich sind: Für Warnungen und Sicherheit immer den <a href="https://www.cfr.toscana.it/">Zivilschutz der Toskana</a>, die <a href="https://allertameteo.regione.emilia-romagna.it/">Wetterwarnungen der Emilia-Romagna</a> und den Lawinenlagebericht <a href="https://meteomont.carabinieri.it/">Meteomont</a> prüfen.</p>
+    <p class="small friends">Befreundete Seiten: <a href="https://www.meteostorm.it/" rel="noopener">Meteostorm</a> (Ligurien und Gewitter)</p>
+    <p class="small">Echtzeit-Beobachtungen: <a href="https://www.cfr.toscana.it/">CFR Toscana</a>, <a href="https://www.arpae.it/">Arpae Emilia-Romagna</a> (CC BY 4.0) und <a href="https://www.meteonetwork.it/">MeteoNetwork</a> (CC BY 4.0), Stationen <a href="https://www.meteonetwork.eu/it/weather-station/tsc238">Val di Luce</a> und <a href="https://www.meteonetwork.eu/it/weather-station/tsc264">Rifugio Le Terrazze</a>.</p>
+    <p class="small"><a href="../de/privacy/">Privacy</a> · <a href="../de/metodo/">Methode und Quellen</a> · <a href="../de/come-funziona/">Wie Wettervorhersagen funktionieren</a> · <a href="../de/pagella/">Zeugnis</a> · <a href="../de/widget/">Gratis-Widget</a> · <a href="../de/inverni/">Winter im Lauf der Jahre</a> · <a href="../de/segnala-neve/">Schnee melden</a> · <a href="../feed.xml">RSS</a> · <a href="../api/v1/forecast.json">JSON-Daten</a> · <a href="mailto:info@crinaleappennino.it">info@crinaleappennino.it</a></p>
+  </div>
+</footer>
+<script>
+(function () {
+  const bar = document.getElementById("appbar");
+  if (!bar) return;
+  const installed = window.matchMedia("(display-mode: standalone)").matches || navigator.standalone;
+  if (installed) return;
+  const ua = navigator.userAgent;
+  const mobile = /iPhone|iPad|iPod|Android/.test(ua);
+  if (!mobile) return;
+  let visits = 1, closedAt = 0;
+  try {
+    visits = +localStorage.getItem("ab-visits") || 0;
+    if (!sessionStorage.getItem("ab-s")) { visits++; localStorage.setItem("ab-visits", visits); sessionStorage.setItem("ab-s", "1"); }
+    closedAt = +localStorage.getItem("ab-closed-at") || (localStorage.getItem("appbar-closed") === "1" ? Date.now() : 0);
+  } catch (e) {}
+  // dalla seconda visita; se chiuso, ripropone dopo 30 giorni
+  if (visits < 2 || (closedAt && Date.now() - closedAt < 30 * 864e5)) return;
+  const inapp = /FBAN|FBAV|Instagram|Line\/|Telegram|WhatsApp|GSA\//.test(ua);
+  bar.dataset.os = inapp ? "inapp" : /iPhone|iPad|iPod/.test(ua) ? "ios" : "android";
+  bar.hidden = false;
+  document.getElementById("appbar-close").addEventListener("click", () => {
+    bar.hidden = true;
+    try { localStorage.setItem("ab-closed-at", Date.now()); localStorage.removeItem("appbar-closed"); } catch (e) {}
+  });
+})();
+if ("serviceWorker" in navigator) {
+  navigator.serviceWorker.register("../sw.js").catch(() => {});
+}
+let deferredInstall = null;
+window.addEventListener("beforeinstallprompt", e => {
+  e.preventDefault(); deferredInstall = e;
+  document.querySelectorAll("#install-btn, .install-btn").forEach(b => b.hidden = false);
+  const ab = document.getElementById("appbar"); if (ab) ab.classList.add("can-install");
+});
+document.addEventListener("click", async e => {
+  if ((e.target.id === "install-btn" || e.target.classList.contains("install-btn")) && deferredInstall) {
+    deferredInstall.prompt(); await deferredInstall.userChoice; deferredInstall = null; e.target.hidden = true;
+  }
+  if (e.target.dataset && e.target.dataset.save && navigator.serviceWorker && navigator.serviceWorker.controller) {
+    const urls = JSON.parse(e.target.dataset.save).map(p => new URL(p, location.href).href);
+    navigator.serviceWorker.controller.postMessage({ type: "save", urls });
+    e.target.textContent = "Auf dem Handy gespeichert \u2713"; e.target.disabled = true;
+  }
+});
+</script>
+</body>
+</html>
